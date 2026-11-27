@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "AuraWave",
+      "hasCanvas": false,
+      "bodyTextLen": 891,
+      "bodyTextHash": "877902e9f7550c0a37a42bc03c4480e0f9faf6434e8a6af625c23d979b84d2ec",
+      "bodyTextPrefix": "AURAWARE HOME STUDIO MODES LISTEN SLOWED · REVERB · SPATIAL SLOW",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "AuraWave",
+      "hasCanvas": false,
+      "bodyTextLen": 866,
+      "bodyTextHash": "71fb23c175f82f86c48c31ef4579cdb38177c87fa651f5b26399e6100ed23c89",
+      "bodyTextPrefix": "AURAWARE SLOWED · REVERB · SPATIAL SLOW THE NIGHT A private stud",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

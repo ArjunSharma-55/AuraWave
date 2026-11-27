@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>AuraWave share card</title>
+  <style>
+    @font-face {
+      font-family: "Instrument Serif";
+      src: url("fonts/InstrumentSerif-Regular.ttf") format("truetype");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "Instrument Serif";
+      src: url("fonts/InstrumentSerif-Italic.ttf") format("truetype");
+      font-weight: 400;
+      font-style: italic;
+    }
+    @font-face {
+      font-family: "Outfit";
+      src: url("fonts/Outfit-Regular.ttf") format("truetype");
+      font-weight: 200 800;
+      font-style: normal;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html, body {
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+      background: #07080c;
+    }
+
+    .card {
+      position: relative;
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+      background: #07080c;
+      color: #f4f1ea;
+    }
+
+    .lamp {
+      position: absolute;
+      left: -80px;
+      top: -120px;
+      width: 780px;
+      height: 620px;
+      background: radial-gradient(
+        ellipse at 40% 42%,
+        rgba(224, 138, 60, 0.22) 0%,
+        rgba(224, 138, 60, 0.07) 38%,
+        rgba(7, 8, 12, 0) 68%
+      );
+      pointer-events: none;
+    }
+
+    .vignette {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at 50% 46%, rgba(7, 8, 12, 0) 36%, rgba(0, 0, 0, 0.42) 100%);
+      pointer-events: none;
+    }
+
+    .rings {
+      position: absolute;
+      right: -360px;
+      top: 50%;
+      width: 720px;
+      height: 720px;
+      transform: translateY(-50%);
+      pointer-events: none;
+    }
+
+    .wave {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 150px;
+      pointer-events: none;
+    }
+
+    .frame {
+      position: absolute;
+      inset: 28px;
+      border: 1px solid rgba(244, 241, 234, 0.16);
+      pointer-events: none;
+    }
+
+    .frame::before,
+    .frame::after {
+      content: "";
+      position: absolute;
+      left: 18px;
+      right: 18px;
+      height: 1px;
+      background: rgba(224, 138, 60, 0.45);
+    }
+
+    .frame::before { top: 18px; }
+    .frame::after { bottom: 18px; }
+
+    .lockup {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      bottom: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .title {
+      font-family: "Instrument Serif", "Liberation Serif", serif;
+      font-weight: 400;
+      font-size: 164px;
+      line-height: 0.74;
+      letter-spacing: 0.46em;
+      color: #f4f1ea;
+    }
+
+    .title span {
+      display: block;
+    }
+
+    .title .wave-word {
+      font-style: italic;
+      letter-spacing: 0.34em;
+      margin-top: 10px;
+    }
+
+    .rule {
+      width: 64px;
+      height: 1px;
+      margin: 22px 0 16px;
+      background: #e08a3c;
+    }
+
+    .tag {
+      font-family: Outfit, "Liberation Sans", sans-serif;
+      font-weight: 420;
+      font-size: 16px;
+      letter-spacing: 0.46em;
+      text-indent: 0.46em;
+      color: #e08a3c;
+      text-transform: uppercase;
+    }
+
+    .foot {
+      position: absolute;
+      left: 52px;
+      right: 52px;
+      bottom: 52px;
+      display: flex;
+      justify-content: space-between;
+      font-family: Outfit, "Liberation Sans", sans-serif;
+      font-weight: 420;
+      font-size: 12px;
+      letter-spacing: 0.34em;
+      text-transform: uppercase;
+      color: rgba(244, 241, 234, 0.62);
+    }
+
+    .grain {
+      position: absolute;
+      inset: 0;
+      width: 1200px;
+      height: 630px;
+      opacity: 0.22;
+      mix-blend-mode: overlay;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="card" id="card">
+    <div class="lamp"></div>
+    <svg class="rings" viewBox="0 0 720 720" aria-hidden="true">
+      <g fill="none" stroke="#e08a3c" stroke-width="1.15">
+        <circle cx="470" cy="360" r="78" opacity="0.72"/>
+        <circle cx="470" cy="360" r="138" opacity="0.48"/>
+        <circle cx="470" cy="360" r="206" opacity="0.32"/>
+        <circle cx="470" cy="360" r="282" opacity="0.2"/>
+        <circle cx="470" cy="360" r="360" opacity="0.12"/>
+      </g>
+    </svg>
+    <svg class="wave" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true">
+      <path
+        d="M0 92 C 70 92 90 48 160 48 C 230 48 250 118 330 118 C 410 118 430 36 520 40 C 610 44 630 108 720 96 C 810 84 840 28 940 40 C 1040 52 1080 100 1200 78"
+        fill="none"
+        stroke="#e08a3c"
+        stroke-width="1.4"
+        opacity="0.85"
+      />
+      <path
+        d="M0 108 C 90 108 120 70 200 70 C 290 70 310 130 400 124 C 500 118 530 58 640 62 C 750 66 780 120 880 108 C 980 96 1040 50 1200 72"
+        fill="none"
+        stroke="#f4f1ea"
+        stroke-width="0.8"
+        opacity="0.28"
+      />
+    </svg>
+    <div class="vignette"></div>
+    <div class="frame"></div>
+    <div class="lockup" id="lockup">
+      <h1 class="title" id="title">
+        <span id="line-aura">AURA</span>
+        <span class="wave-word" id="line-wave">WAVE</span>
+      </h1>
+      <div class="rule"></div>
+      <p class="tag" id="tag">Slowed · Reverb · Spatial</p>
+    </div>
+    <div class="foot">
+      <span>Cinematic audio</span>
+      <span>Studio</span>
+    </div>
+    <svg class="grain" aria-hidden="true">
+      <filter id="grain">
+        <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+      <rect width="100%" height="100%" filter="url(#grain)"/>
+    </svg>
+  </div>
+</body>
+</html>
